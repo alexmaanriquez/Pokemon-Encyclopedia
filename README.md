@@ -1,25 +1,51 @@
 # Pokémon Encyclopedia & Discovery
 
-## Project Description
+## Overview
 
-My program will be an interactive Pokémon Encyclopedia that uses the PokéAPI to retrieve information about different Pokémon.
+Pokémon Encyclopedia & Discovery is a Java console application that retrieves Pokémon information using the [PokéAPI](https://pokeapi.co/).
 
-The user will be able to search for a Pokémon by entering its name or Pokédex number. The program will retrieve information from the API, including the Pokémon's name, ID, height, weight, types, abilities, and base stats.
+The program allows users to search for Pokémon, view their information and base statistics, and compare two Pokémon.
 
-In addition to searching for Pokémon, the program will allow users to compare two Pokémon based on their stats, including attack, defense, and speed. The program will calculate and display which Pokémon has the higher stats.
+This project demonstrates the use of Java, HTTP requests, JSON data, and methods to retrieve and process information from an external API.
 
-The goal of this project is to create an interactive Pokémon discovery experience using Java and JSON data from a Web API.
+## Features
 
-## API Information
+- Search for Pokémon by name or Pokédex ID.
+- Retrieve Pokémon information from the PokéAPI.
+- Display Pokémon height, weight, types, abilities, and base stats.
+- Compare two Pokémon using their base stat totals.
+- Display results through an interactive console menu.
 
-**API:** PokéAPI
+## Technologies Used
 
-**Example API URL:**
+- Java 17
+- PokéAPI
+- HTTP Client
+- org.json library
+- JSON data processing
 
-https://pokeapi.co/api/v2/pokemon/pikachu
+## Requirements
 
-The Pokémon name or Pokédex number at the end of the URL will change depending on the user's search.
+- Java 17 or later
+- Internet connection
+- Included JSON library (`lib/json-20250517.jar`)
 
-## Programming Language
+## How to Run
 
-Java
+Compile the program:
+
+```bash
+javac -cp ".:lib/json-20250517.jar" PokemonExplorer.java
+```
+
+Run the program:
+
+```bash
+java -cp ".:lib/json-20250517.jar" PokemonExplorer
+```
+
+## API
+
+This project uses the PokéAPI to retrieve Pokémon data.
+
+Website: https://pokeapi.co/
